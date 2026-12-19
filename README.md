@@ -2,9 +2,9 @@
 
 A local-first AI prompt organizer for creators and developers. Save reusable prompts, personalize dynamic variables, and keep your library on your device — no account or backend required.
 
-![PromptVault screenshot](./screenshots/promptvault-icon.svg)
+![PromptVault screenshot](./promptvault-icon.svg)
 
-> Add a screenshot of the app at `screenshots/promptvault-icon.svg` (or update the path above).
+> Add a screenshot of the app at `./promptvault-icon.svg` (or update the path above).
 
 ## Features
 
